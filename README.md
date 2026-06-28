@@ -61,7 +61,7 @@ This sketch targets the **Guition ESP32-2432S028**, commonly known as the **Chea
 | MISO | 39 |
 | MOSI | 32 |
 
-> These are the default pins on the CYD board. If you are using a different ESP32 board, adjust the `#define` values at the top of `DYN_claude.ino`.
+> These are the default pins on the CYD board. If you are using a different ESP32 board, adjust the `#define` values at the top of `DYN_Loveclm.ino`.
 
 ---
 
@@ -98,7 +98,7 @@ The following libraries are part of the ESP32 Arduino core and require no separa
 
 ## Installation
 
-1. Download `DYN_claude.ino` from the [Releases](../../releases) page
+1. Download `DYN_Loveclm.ino` from the [Releases](../../releases) page
 2. Open it in Arduino IDE
 3. Install the required libraries listed above
 4. Select your board and port
