@@ -24,7 +24,6 @@ An ESP32 development board changes that equation entirely. It is inexpensive, wi
 - **DynDNS IP comparison** — shows the IP currently registered on DynDNS alongside your public IP so you can spot mismatches instantly
 - **First-boot AP mode** — device broadcasts its own Wi-Fi access point when no credentials are saved, so you can configure it from your phone or laptop without touching any code
 - **Screen rotation** — tap the rotation button to flip the display 180°, useful depending on how the device is mounted
-- **mDNS** — reachable at `http://LOVECLM-DYN-Updater.local` from any device that supports mDNS (Windows, macOS, iOS, Android)
 - **Persistent settings** — all configuration is saved to flash and survives power cycles
 
 ---
@@ -122,7 +121,6 @@ On the very first boot (or any time no WiFi credentials are saved), the device s
 
 After setup, you can reach the web UI from any device on the same network at:
 - `http://<device-IP>` (IP shown on the device screen)
-- `http://LOVECLM-DYN-Updater.local` (mDNS, no IP needed)
 
 ---
 
@@ -160,7 +158,7 @@ After setup, you can reach the web UI from any device on the same network at:
 | Area | Action |
 |---|---|
 | **STATUS card** | Force an immediate DynDNS update |
-| **INTERVAL card** | Cycle update interval: 5 → 10 → 30 → 60 → 5 min |
+| **INTERVAL card** | Cycle update interval: 5 → 10 → 30 → 60 mins |
 | **↻ button** (top-right) | Toggle screen rotation 0° / 180° |
 
 > Tapping STATUS more than once within 30 seconds shows a **"PLEASE WAIT"** warning. This is intentional — frequent unnecessary updates can trigger DynDNS abuse prevention and get your account blocked.
